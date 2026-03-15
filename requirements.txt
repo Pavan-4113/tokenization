@@ -1,0 +1,5 @@
+# !pip install transformers>=4.46.1
+
+#warnings
+import warnings
+warning.filterwarnings("ignore")
